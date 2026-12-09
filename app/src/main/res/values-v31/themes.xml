@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Android 12+ system splash: use the same standalone RVH emblem as
+         the launcher. Keep the system splash background on-brand. -->
+    <style name="Theme.RvhVideo" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="android:windowSplashScreenBackground">#03070C</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@drawable/rvh_launcher_foreground</item>
+        <item name="android:windowBackground">@android:color/black</item>
+        <item name="android:statusBarColor">@android:color/black</item>
+        <item name="android:navigationBarColor">@android:color/black</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+</resources>
