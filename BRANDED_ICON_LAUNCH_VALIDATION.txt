@@ -1,0 +1,7 @@
+BRANDED ICON / LAUNCH VALIDATION\n\nPASS: manifest uses normal launcher resource\nPASS: manifest uses round launcher resource\nPASS: normal adaptive icon uses foreground\nPASS: round adaptive icon uses foreground\nPASS: foreground XML points to new padded artwork\nPASS: adaptive background remains deep charcoal\nPASS: dedication screen displays rvh_app_icon\nPASS: Android 12+ splash uses new launcher emblem\nPASS: Android 12+ splash uses deep charcoal\nPASS: app label remains separate\nPASS: new artwork is transparent-source based\nPASS: new app artwork generated\nPASS: new adaptive foreground generated\nPASS: Android 12+ splash uses new standalone foreground\nPASS: Android 12+ splash avoids old adaptive full icon reference\n\nSource resource checks passed. Android compilation and visual confirmation on a physical launcher remain outstanding.\n
+PASS: full-resolution user-supplied RVH artwork replaces old generic mark
+PASS: adaptive foreground contains full artwork inset within safe area
+PASS: Compose launch image increased to 268dp and no longer double-clipped
+PASS: Android 12+ splash references full-resolution RVH artwork
+PASS: product name remains separate from icon artwork
+Android build and physical-device visual confirmation remain outstanding.
