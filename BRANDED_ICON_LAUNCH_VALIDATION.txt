@@ -1,0 +1,13 @@
+BRANDED ICON / LAUNCH SOURCE VALIDATION
+
+PASS: manifest references normal and round adaptive launcher resources
+PASS: both adaptive launcher resources use the shared foreground and background
+PASS: adaptive foreground XML references rvh_launcher_foreground.png
+PASS: adaptive background remains deep charcoal (#03070C)
+PASS: Compose dedication screen references rvh_splash_icon.png
+PASS: Android 12+ system splash references rvh_splash_icon.png
+PASS: app label remains separate from the emblem artwork
+PASS: no source references remain to the retired rvh_app_icon.png asset
+
+This is a source/resource-reference check only. Android compilation, APK packaging,
+and visual confirmation on a physical launcher remain separate release gates.
